@@ -9,7 +9,7 @@ declare(strict_types=1);
 //
 // daily
 //
-$dailyReleaseDateLinux = '20261202';
+$dailyReleaseDateLinux = '20261203';
 $dailyReleaseDateWindows = '20261201';
 $dailyReleaseDateMacos = '20260829';
 
