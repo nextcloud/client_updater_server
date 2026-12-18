@@ -17,11 +17,11 @@ $dailyReleaseDateMacos = '20260829';
 // beta
 // should point to stable, once stable is released
 //
-$betaReleaseDate = '2026-12-15 18:00';
-$betaVersionInternal = '35.0.6'; // short string
-$betaVersion = '35.0.6'; // long string like '3.16.0-rc3' used to hide the cryptical subversion like .58 from the user;
-$betaVersionSignature = 'pSwkM7aGlIlHZTkAXGAH9UOc6h4ZOqF1cQfLBJyjvkoxUFB6kcFLe84+6FAbY7bh5eigVOPYG7ifJ2qaE7g3Aw==';
-$betaVersionLength = 157895972;
+$betaReleaseDate = '2026-12-18 16:00';
+$betaVersionInternal = '35.0.82'; // short string
+$betaVersion = '35.1.0-rc2'; // long string like '3.16.0-rc3' used to hide the cryptical subversion like .58 from the user;
+$betaVersionSignature = '/nFFybzKdgViodjYhl0AldXEOk1k4Jh5EWj+2LyJ+UGOusu8DZ/92u2yXe6fsj4JHmkWGSwFPi0fuy1uXCrqCg==';
+$betaVersionLength = 165353841;
 
 //
 // stable Qt6.9 (macOS 11 / 12 — not compatible with Qt6.10)
