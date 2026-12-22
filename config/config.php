@@ -37,10 +37,10 @@ $stableQt69VersionFileProviderLength = 373257027;
 //
 // stable
 //
-$stableReleaseDate = '2026-12-15 18:00';
-$stableVersion = '35.0.6';
-$stableVersionSignature = 'pSwkM7aGlIlHZTkAXGAH9UOc6h4ZOqF1cQfLBJyjvkoxUFB6kcFLe84+6FAbY7bh5eigVOPYG7ifJ2qaE7g3Aw==';
-$stableVersionLength = 157895972;
+$stableReleaseDate = '2026-12-22 18:30';
+$stableVersion = '35.0.7';
+$stableVersionSignature = 'Rz7x/zvyR82lW9QkzDdUNhLyZpjIagmPM9GUrlV301FCwbbPKD6ghEEVeN3wW6RwaB2DnOVGmU5za63dw8huCA==';
+$stableVersionLength = 158032464;
 
 //
 // enterprise 
